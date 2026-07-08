@@ -1,16 +1,16 @@
-## Hi there 👋
+# Harsha Vardhan Tanoori | SOC Analyst L2 & Detection Engineer
+Welcome to my security portfolio. I specialize in advanced threat hunting, Incident and log analysis, detection engineering, and incident response automation. 
 
-<!--
-**HarshaSOC/HarshaSoc** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛡️ Technical Skill Matrix
+- **SIEM / Logging:** Splunk (SPL), Microsoft Sentinel (KQL), Elastic Stack, Logstash
+- **EDR / XDR:** CrowdStrike Falcon, Microsoft Defender for Endpoint, Wazuh EDR
+- **Security Engineering:** Sigma Rules, YARA, Threat Intel Integration (MISP, AbuseIPDB)
+- **Scripting & Automation:** Python, PowerShell, Bash, REST APIs
+- **Frameworks:** MITRE ATT&CK, NIST SP 800-61 r2, Cyber Kill Chain
 
-Here are some ideas to get you started:
+## 📁 Key Repositories
+* [**Alert-investigations**](https://github.com/HarshaSOC/Alert-investigations) - Real-world alert analysis for various security incidents.
+* [**Incident-response-playbooks**](https://github.com/HarshaSOC/Incident-response-playbooks) - Deep-dive investigation reports, sanitised incident timelines, and analytical briefs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/harshatanoori/) | sriharshavardhantanoori@gmail.com
